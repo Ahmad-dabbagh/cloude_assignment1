@@ -52,7 +52,6 @@ func ExchangeHandler() http.HandlerFunc {
 
 			rate, st, err := services.GetExchangeRate(base.BaseCurrency, target)
 			if err != nil {
-				// “graceful”: نكمّل ونترك العملة اللي فشلت (بدل ما نكسر كل الطلب)
 				_ = st
 				continue
 			}

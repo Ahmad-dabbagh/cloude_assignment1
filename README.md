@@ -159,24 +159,9 @@ curl http://localhost:8080/countryinfo/v1/status/
 
 ## Deployment (Render)
 
-The service is designed for deployment on Render.
+i rendered it and it got live , and it said (OK) at this link
 
-The server reads the port from:
-
-os.Getenv("PORT")
-
-Render automatically provides this variable.
-
-Deployment steps:
-
-1. Push the project to a GitHub repository.
-2. Create a new Web Service on Render.
-3. Build command:
-   go build -o app
-4. Start command:
-   ./app
-5. Ensure PORT is used (already implemented).
-
+ https://cloude-assignment1-1.onrender.com/
 ---
 
 ## Design Considerations
