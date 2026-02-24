@@ -9,7 +9,6 @@ import (
 	"strings"
 )
 
-// IMPORTANT: لا تعتمد على handler هنا
 const RESTCOUNTRIES_BASE = "http://129.241.150.113:8080/v3.1"
 
 func CheckRestCountriesStatus() int {

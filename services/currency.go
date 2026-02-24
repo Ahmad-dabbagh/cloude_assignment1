@@ -40,7 +40,7 @@ func tryCurrencyEndpoints(base string, target string) (float64, int, error) {
 		return 0, http.StatusBadRequest, errors.New("base/target currency must not be empty")
 	}
 	if base == target {
-		// نفس العملة = rate 1.0
+		// same currency = rate 1.0
 		return 1.0, http.StatusOK, nil
 	}
 
