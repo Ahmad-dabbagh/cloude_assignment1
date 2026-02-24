@@ -198,7 +198,9 @@ Deployment steps:
 - Add automated tests.
 
 ---
-
+## AI usage 
+AI was used to improve English phrasing 
+helping to a better understanding of the assignment 
 ## Author
 
 Assignment 1 – Ahmad Dabbagh NTNU  
